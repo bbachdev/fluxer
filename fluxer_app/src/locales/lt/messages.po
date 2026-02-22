@@ -14435,8 +14435,8 @@ msgid "Read the community's audit log of changes and moderation actions."
 msgstr "Skaitykite bendruomenės audito žurnalą apie pakeitimus ir moderavimo veiksmus."
 
 #: src/components/modals/tabs/ApplicationsTab/index.tsx:160
-msgid "Read the Documentation (fluxer.dev)"
-msgstr "Skaitykite dokumentaciją (fluxer.dev)"
+msgid "Read the Documentation (docs.fluxer.app)"
+msgstr "Skaitykite dokumentaciją (docs.fluxer.app)"
 
 #: src/components/modals/components/plutonium/BottomCTASection.tsx:60
 msgid "Ready to Buy a Gift?"

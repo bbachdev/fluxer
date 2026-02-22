@@ -14435,8 +14435,8 @@ msgid "Read the community's audit log of changes and moderation actions."
 msgstr "Διάβασε το αρχείο ελέγχου της κοινότητας για αλλαγές και ενέργειες διαχείρισης."
 
 #: src/components/modals/tabs/ApplicationsTab/index.tsx:160
-msgid "Read the Documentation (fluxer.dev)"
-msgstr "Διάβασε την τεκμηρίωση (fluxer.dev)"
+msgid "Read the Documentation (docs.fluxer.app)"
+msgstr "Διάβασε την τεκμηρίωση (docs.fluxer.app)"
 
 #: src/components/modals/components/plutonium/BottomCTASection.tsx:60
 msgid "Ready to Buy a Gift?"
